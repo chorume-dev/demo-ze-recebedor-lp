@@ -2,6 +2,10 @@
 
 Projeto comparativo criado para testar **GPT-6.3 Astra** (ChatGPT) e **Claude Opus 5.6** (Claude) lado a lado usando o **Higgsfield MCP** (`muse_image_2_0` e `muse_video_2_0`) para construir uma Landing Page em 3D para o app **Zé Recebedor**.
 
+[![Prévia do vídeo no YouTube — mano deyvin](preview.jpg)](https://www.youtube.com/@manodeyvin)
+
+- **Vídeo no YouTube (canal @manodeyvin):** [https://www.youtube.com/@manodeyvin](https://www.youtube.com/@manodeyvin) *(em breve link direto do vídeo)*
+
 > **Plano de Natal da Higgsfield:** ganhe **até 70% de desconto + 20.000 créditos** pelo link:
 > **[https://higgsfield.ai/ab/liyetq](https://higgsfield.ai/ab/liyetq)**
 
