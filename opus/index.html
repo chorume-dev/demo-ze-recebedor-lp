@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zé Recebedor: entrega com palavra-chave na portaria</title>
+<meta name="description" content="O entregador lê o QR da portaria, assina na tela e a palavra-chave confirma a entrega.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/png" href="assets/site/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="fundo" aria-hidden="true"><div class="fundo-amarelo"></div></div>
+<canvas id="cena" aria-hidden="true"></canvas>
+
+<header class="topo">
+  <a class="marca" href="#hero"><img src="assets/site/logo.webp" width="40" height="40" alt=""><span>Zé Recebedor</span></a>
+  <a class="topo-link" href="#quero">Quero no meu prédio</a>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="hero">
+    <div class="hero-fixo">
+      <div class="hero-texto">
+        <h1>Chegou encomenda? Só entrega com <em>palavra&#8209;chave.</em></h1>
+        <p>O entregador lê o QR da portaria, assina na tela e a palavra-chave confirma a entrega.</p>
+        <a class="botao botao-amarelo" href="#quero">Quero no meu prédio</a>
+      </div>
+      <img class="reserva reserva-hero" src="assets/site/hero-celular.webp" alt="Celular com o app Zé Recebedor mostrando a palavra-chave SOLAR" loading="lazy">
+    </div>
+  </section>
+
+  <section class="passos" id="como-funciona" aria-label="Como funciona">
+    <article class="passo" data-passo="1">
+      <div class="passo-fixo"><div class="passo-texto">
+        <span class="num" aria-hidden="true">1</span>
+        <h2>A plaquinha fica na portaria</h2>
+        <p>O prédio deixa o QR Code no balcão, à vista de quem chega com encomenda.</p>
+      </div></div>
+    </article>
+    <article class="passo" data-passo="2">
+      <div class="passo-fixo"><div class="passo-texto">
+        <span class="num" aria-hidden="true">2</span>
+        <h2>O entregador lê o QR</h2>
+        <p>O porteiro pede, o entregador aponta o celular e o app faz a leitura.</p>
+      </div><img class="reserva" src="assets/site/tela-1.webp" alt="Tela de leitura do QR Code" loading="lazy"></div>
+    </article>
+    <article class="passo" data-passo="3">
+      <div class="passo-fixo"><div class="passo-texto">
+        <span class="num" aria-hidden="true">3</span>
+        <h2>Assina ali mesmo, na tela</h2>
+        <p>Assinou com o dedo, tocou em “Ver a palavra chave”.</p>
+      </div><img class="reserva" src="assets/site/tela-2.webp" alt="Tela de assinatura com o botão Ver a palavra chave" loading="lazy"></div>
+    </article>
+    <article class="passo" data-passo="4">
+      <div class="passo-fixo"><div class="passo-texto">
+        <span class="num" aria-hidden="true">4</span>
+        <h2>Saiu a palavra, tá entregue</h2>
+        <p>A palavra-chave aparece gigante. É só tocar em “Finalizar”.</p>
+      </div><img class="reserva" src="assets/site/tela-3.webp" alt="Tela de entrega liberada com a palavra-chave SOLAR" loading="lazy"></div>
+    </article>
+  </section>
+
+  <section class="prova" aria-labelledby="prova-t">
+    <h2 id="prova-t">Na portaria, é assim.</h2>
+    <figure class="cena-b">
+      <div class="cena-b-quadro">
+        <!-- V1 (video-portaria-qr) entra aqui no lugar da imagem -->
+        <img src="assets/site/card-qr-porteiro.webp" srcset="assets/site/card-qr-porteiro-m.webp 1000w, assets/site/card-qr-porteiro.webp 2000w" sizes="100vw" width="2000" height="1123" loading="lazy" alt="Porteiro mostra a plaquinha de QR Code enquanto o entregador aponta o celular com o app aberto">
+      </div>
+      <figcaption>O porteiro mostra a plaquinha, o entregador lê na hora.</figcaption>
+    </figure>
+    <div class="cena-c">
+      <div class="cena-c-quadro">
+        <!-- V2 (video-palavra-solar) entra aqui no lugar da imagem -->
+        <img src="assets/site/card-palavra-solar.webp" srcset="assets/site/card-palavra-solar-m.webp 1000w, assets/site/card-palavra-solar.webp 2000w" sizes="(max-width: 860px) 100vw, 62vw" width="2000" height="1123" loading="lazy" alt="Celular no balcão com a palavra-chave SOLAR e o botão Finalizar">
+      </div>
+      <div class="cena-c-texto">
+        <h3>Palavra grande, pra ler de longe.</h3>
+        <p>Sem letrinha miúda. Uma palavra e um botão.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="quero">
+    <div class="final-fixo">
+      <h2>Bota o Zé na portaria.</h2>
+      <!-- TROCAR O DESTINO: hoje abre o WhatsApp sem número definido.
+           Com número: https://wa.me/55DDDNUMERO?text=... -->
+      <a class="botao botao-amarelo" id="cta" target="_blank" rel="noopener" href="https://wa.me/?text=Quero%20o%20Z%C3%A9%20Recebedor%20no%20meu%20pr%C3%A9dio">Quero no meu prédio</a>
+    </div>
+  </section>
+</main>
+
+<script src="app.js" defer></script>
+</body>
+</html>

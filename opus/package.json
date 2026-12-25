@@ -1,0 +1,18 @@
+{
+  "name": "ze-recebedor-lp",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --loader:.webp=dataurl --outfile=app.js",
+    "dev": "esbuild src/main.js --bundle --format=iife --target=es2020 --loader:.webp=dataurl --outfile=app.js --servedir=. --serve=5173"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/archivo-black": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "opentype.js": "^2.0.2"
+  }
+}
